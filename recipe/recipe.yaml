@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.9"
+  version: "0.1.12"
 
 package:
   name: nebari-frames
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/nebari-dev/nebari-frames/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: b686687d8c1b81fa439f333afd2e616f35cd1a71573ab53f43992903f559307a
+  sha256: de87a633a7f2c7bfcc874ad7437a4c6ab0c55739309f61bac4af6abde73a2623
 
 build:
   number: 0
